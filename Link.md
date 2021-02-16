@@ -1,4 +1,4 @@
-Here is a list of commands that play around with message links.
+This is a list of commands that play around with message links.
 
 |Command|Arguments|Description|
 |---|---|---|
