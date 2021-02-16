@@ -1,4 +1,4 @@
-Here is a list of commands that only Admins and Moderators can use.
+This is a list of commands that only Admins and Moderators can use.
 
 |Command|Arguments|Description|
 |---|---|---|
